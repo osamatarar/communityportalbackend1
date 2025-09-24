@@ -1,0 +1,22 @@
+﻿Scaffold-DbContext "Server=188.245.47.154;Database=CommunityPortal;User Id=sa;Password=Abcd@1234;TrustServerCertificate=True;" Microsoft.EntityFrameworkCore.SqlServer -OutputDir DBModels
+---------------
+
+{
+  "SPName": "dbo.GetRoles",
+  "SPParams": {
+    "RoleName": "Admin",
+    "IsActive": true
+  },
+  "SearchColumns": {
+    "RoleName": "Admin",
+    "RoleDescription": "Manager"
+  },
+  "SortColumns": {
+    "RoleName": "ASC",
+    "InsertDate": "DESC"
+  },
+  "PageNumber": 1,
+  "PageSize": 10
+}
+
+-- jZae727K08KaOmKSgOaGzww/XVqGr/PKEgIMkjrcbJI= -- 123456
